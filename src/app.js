@@ -17,9 +17,7 @@ app.use('/auth', rateLimit({ windowMs: 15 * 60 * 1000, limit: 20 }), authRouter)
 
 app.get('/', (req, res) => {
   res.json({
-    message: 'Xin chào từ đám mây!',Image	Kích thước	HIGH	CRITICAL
-    node:22-alpine (notes-api:alpine)	(ghi số MB từ docker images)	(ghi số HIGH)	(ghi số CRITICAL)
-    node:22 (notes-api:full)	(ghi số GB từ docker images
+    message: 'Xin chào từ đám mây!',
     host: os.hostname(),
     platform: `${os.type()} ${os.release()}`,
     cpus: os.cpus().length,
